@@ -1,6 +1,6 @@
 cask "olympus-coder" do
-  version "0.3.10"
-  sha256 "95df803a02ddc49d812786afd3413393c0eef72ddca3cb02323cf82a5046f5dc"
+  version "0.3.11"
+  sha256 "7c0b785b3aa8e055808b1b06e70f1d614ea3a7dbec451450d9e329c775bad30a"
 
   url "https://github.com/martianacademy/olympus-coder/releases/download/v#{version}/Olympus.Coder-#{version}-arm64.dmg"
   name "Olympus Coder"

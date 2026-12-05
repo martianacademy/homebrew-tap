@@ -5,10 +5,10 @@ cask "olympus-coder" do
   url "https://github.com/martianacademy/olympus-coder/releases/download/v#{version}/Olympus.Coder-#{version}-arm64.dmg"
   name "Olympus Coder"
   desc "Open-source desktop workbench for Claude Code, Codex, Antigravity, and 18+ ACP coding agents"
-  homepage "https://github.com/martianacademy/olympus-coder"
+  homepage "https://olympuscoder.com"
 
   livecheck do
-    url :homepage
+    url :url
     strategy :github_latest
   end
 
